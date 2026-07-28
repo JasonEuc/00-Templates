@@ -201,6 +201,16 @@ cython_debug/
 .cursorignore
 .cursorindexingignore
 
+# Core macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# macOS custom folder icons
+Icon"$'\r'"$'\r'
+
+# Windows folder files
+desktop.ini
 # Marimo
 marimo/_static/
 marimo/_lsp/
