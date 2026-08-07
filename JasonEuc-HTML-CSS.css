@@ -247,8 +247,10 @@ hr {
     vertical-align: middle;
 }
 
-.draft { background-color: #d6a946; color: #333; }
-.approved { background-color: #00AFB5; color: #333; }
+.draft { background-color: #d6a946; color: #333; border: 1px solid #333; }
+.released { background-color: #50C878; color: #333; border: 1px solid #333; }
+.approved { background-color: #00AFB5; color: #333; border: 1px solid #333; }
+.obsolete { background-color: #b4b4b4; color: #333; border: 1px solid #333; }
 .confidential { background-color: #fad1db; color: #333333; border: 1px solid #333; }
 
 /* --- Tables (The "Cramped" Fix) --- */
